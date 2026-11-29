@@ -1,0 +1,22 @@
+PASS: Historical baseline reconciles to 20 cash deals / INR 20 lakh
+PASS: Distinct responding brands 109; qualified 60
+PASS: Early snapshot excludes future confirmation
+PASS: Warm introductions 6 deals / INR 640000
+PASS: Base target equals cohort sum
+PASS: Initial collected INR 535000
+PASS: Initial 10 signed, INR 1170000 face
+PASS: Receipt raises actual cash by exactly 50000
+PASS: Storage roundtrip preserves receipt
+PASS: Duplicate reference rejected
+PASS: Slot cap constrains forecast
+PASS: Live edit changes forecasts
+PASS: Funnel validation rejects bad counts
+PASS: Unknown historical receipts handled
+PASS: Historical comparison reads both channels
+PASS: Follow-up retains scope and changes date
+PASS: Draft requires confirmation
+PASS: Confirmed task persists
+PASS: Task survives storage roundtrip
+PASS: Export schema validates
+PASS: No browser runtime errors
+21 checks passed
